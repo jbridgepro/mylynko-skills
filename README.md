@@ -7,7 +7,7 @@ Production MCP URL: `https://api.mylynko.com/mcp`
 ## Cursor
 
 ```bash
-npx degit jbridgpro/mylynko-skills/cursor-plugin ~/.cursor/plugins/local/mylynko
+npx degit jbridgepro/mylynko-skills/cursor-plugin ~/.cursor/plugins/local/mylynko
 ```
 
 Reload Cursor. On first tool use, complete OAuth and approve library scopes (`links:read`, `links:write`, `collections:read`, `collections:write`). Optional: reconnect for `chats:read` (chat search), sharing, monitoring, or shopping.
