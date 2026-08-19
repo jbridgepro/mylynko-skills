@@ -1,0 +1,25 @@
+{
+  "name": "mylynko",
+  "displayName": "MyLynko",
+  "version": "1.0.0",
+  "description": "Save research, manage collections, and search your MyLynko library from Cursor via MCP.",
+  "author": {
+    "name": "MyLynko"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mylynko",
+    "collections",
+    "research",
+    "library"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "research",
+    "bookmarks"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
